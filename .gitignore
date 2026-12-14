@@ -1,0 +1,7 @@
+# Benchmark data is not redistributed (ships with MATLAB Deep Learning Toolbox)
+DigitDataset/
+# Model fine-tuned on demo feedback (personal; best_model.mat IS published so the demos run out of the box)
+models/adapted_model.mat
+# Feedback collected while playing with the demos (may contain other people's handwriting)
+data/feedback/
+*.asv
